@@ -282,7 +282,7 @@ git clone https://github.com/<your-username>/<your-repo-name>.git
 
 ## 📄 License
 
-Application code: released under the **MIT License** (add a `LICENSE` file).
+Application code: released under the **MIT License**.
 STM32 HAL / BSP drivers in `Drivers/` remain under their original **STMicroelectronics licenses**.
 
 ---
